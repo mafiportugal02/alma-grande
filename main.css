@@ -1,0 +1,277 @@
+/*<body></body>*/
+body {
+    margin:0;
+    overflow-x: hidden;
+    /*font-family: Garamond serif; /*Tipo de fonte*/
+    caret-color: transparent;
+    text-align: center;
+}
+/*---------------------------------------------"SCREEN SPLASH"---------------------------------------------*/
+/*Fonte: https://www.youtube.com/watch?v=MOlaldp1Fv4*/
+.splash{
+    position:relative;
+    top:0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: #ffffff;
+    z-index: 200;
+    text-align: center;
+    /*line-height: 90vh;*/
+}
+
+.splash.display-none{
+    position: fixed;
+    opacity: 0;
+    top:0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+    z-index: -100;
+    text-align: center;
+    line-height: 90vh;
+    transition: all 0.3s;
+}
+
+/*________________________________________SPLASH______________________________________*/
+.splash>div{
+    transform: translate(-50%, -50%);
+    position:absolute;
+    top:50%;
+    left:50%;
+    width:100%;
+    line-height:initial;
+}
+
+/*para desktop*/
+@media screen and (min-width:962px) {
+    .splash>div{
+        font-size:8rem;
+    }
+}
+
+/*para tablets*/
+@media screen and (max-width: 962px) {
+    .splash>div{
+        font-size:7rem;
+    }
+}
+
+@keyframes fadeIn {
+    to{
+        opacity: 0;
+    }
+}
+
+.fade-in{
+    opacity: 1;
+    animation: fadeIn 1s ease-in forwards;
+}
+/*-----------------------------------------------------------------------------------------------------------*/
+/*Definições dos videos (full screen)*/
+video{
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+
+/*Botão de informação*/
+.info {
+    position: absolute;
+    top: 20px;
+    right: 16px;
+    z-index: 0;
+    align-self: flex-end;
+    animation-duration: 3s;
+    transform-origin: bottom;
+}
+.bounce:hover {
+    animation-name: bounce;
+    animation-timing-function: ease;
+}
+
+@keyframes bounce {
+    0%   { transform: translateY(0); }
+    50%  { transform: translateY(-20px); }
+    100% { transform: translateY(0); }
+}
+
+/*Botão do play dos videos*/
+.play{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.4);
+    transition: all .2s ease-in-out;
+}
+
+.zoom{
+    text-align:center;
+    align-items:center;
+    position:absolute;
+    bottom:8%;
+    left:50%;
+    margin: 24px;
+}
+
+.play:hover {
+    transform: translate(-50%,-50%) scale(0.5) ;
+    position:absolute;
+    top:50%;
+    left:50%;
+}
+
+.texto-info{
+    font-family: Scala Sans, sans-serif;
+    color: white;
+    font-size: 1.375rem;
+    margin-left: 22%;
+    margin-right: 22%;
+    line-height: 1.5;
+    text-align: left;
+    animation: fadeIn 5s;
+    -webkit-animation: fadeIn 10s;
+    -moz-animation: fadeIn 10s;
+    -o-animation: fadeIn 10s;
+}
+
+.row{
+    width: 100%;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin-left: 5%;
+}
+
+.como_utilizar{
+    color: black;
+    text-align: left;
+    font-family: Scala Sans, sans-serif;
+    line-height: 1.5;
+    font-size: 1.375rem;
+    width:50%;
+    display:inline-block;
+}
+
+.img_teclas{
+    width:40%;
+    display:inline-block;
+}
+
+.img_teclas>img{
+    width:70%;
+    height:50%;
+    mix-blend-mode:color-burn;
+}
+
+.explicação {
+    margin-top:15px;
+}
+
+.explicação>p{
+    margin-top:8px;
+    margin-bottom:0;
+}
+
+.how{
+   font-size: 1.5rem;
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+@-moz-keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+@-webkit-keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+@-o-keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+.overlay {
+    height: 0;
+    width: 100%;
+    position: fixed;
+    z-index: 200;
+    top: 0;
+    left: 0;
+    background-color: black;
+    overflow-y: hidden;
+    transition: 0.5s;
+}
+
+.overlay-content {
+    position: relative;
+    top: 30%;
+    text-align: center;
+}
+
+.overlay a {
+    padding: 8px;
+    text-decoration: none;
+    font-size: 36px;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+}
+.overlay a:hover, .overlay a:focus {
+    color: #f1f1f1;
+}
+
+.overlay .fechar {
+    position: absolute;
+    top: 20px;
+    right: 16px;
+}
+
+.fechar:hover{
+    opacity: 0.5;
+}
+
+.btn_inicio{
+    margin-top:1%;
+    margin-right:1%;
+    position:absolute;
+    top:0;
+    right:0;
+    text-decoration:none;
+    color:black;
+    font-family: Scala Sans, sans serif;
+    text-align:center;
+    width:100px;
+}
+.btn_inicio:hover{
+    transform: scale(1.1) ;
+    transition: all .2s ease-in-out;
+}
+
+.btn_inicio img{
+    width:100%;
+    height:100%;
+}
+
+.inicio{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-55%);
+}
+
+
+

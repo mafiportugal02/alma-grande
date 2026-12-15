@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>O Alma Grande</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <link rel="shortcut icon" type="img/png" href="imagens/short_icon.png">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+<!------------------------------------------------INTRODUÇÃO COM FADE IN----------------------------------------------->
+<div class="splash">
+    <div>O Alma Grande</div>
+</div>
+<!-----------------------------------------------ÍCONE INFORMAÇÃO-------------------------------------------------->
+<div class="overlay" id="info">
+    <a class="fechar" href="javascript:void(0)" onclick="closeNav()"><img src="imagens/x.png" alt="" width="40"></a>
+    <div class="overlay-content">
+        <p class="texto-info">Este objeto multimédia foi desenvolvido para a unidade curricular de Projeto 3 - Aplicações Multimédia
+            por Alexandra Fernandes, Leonor Domingues e Mafalda Portugal sob a orientação dos professores Ana Boavida, João Castro, Pedro Martins e Luís Pereira.
+            </p>
+        <p class="texto-info">Consiste na transmediação da obra "O Alma Grande" (Novos Contos da Montanha) do escritor Miguel Torga.</p>
+    </div>
+</div>
+<span onclick="openNav()" style="cursor:pointer">
+    <img class="info icone bounce" alt="icone"  src="imagens/informacao.png" width="50" title="Ver mais informações">
+</span>
+<div class="row">
+    <div class="como_utilizar">
+        <div class="how"><b>INSTRUÇÕES DE UTILIZAÇÃO</b></div>
+        <div class="explicação"><p>Este objeto multimédia foi projetado para computador e, como tal, recomenda-se a sua utilização nesse dispositivo.</p>
+            <p>É formado por um conjunto de vídeos e para uma melhor experiência aconselha-se colocar em tela cheia.</p>
+            <p>Para prosseguir na história, clique nas teclas "D" ou na "Seta DIR". Para voltar atrás, clique nas teclas "A" ou na "Seta ESQ".</p>
+            <p>Clique no botão "Play" para iniciar.</p>
+        </div>
+    </div>
+    <div class="img_teclas"><img src="imagens/vvv.gif" width="690" height="388" alt="imagem gif teclas computador"></div>
+</div>
+<!---------------------------------------------BOTÃO DO PLAY------------------------------------------------------>
+<a class="zoom" href="video.html"><img class="play zoom-in-zoom-out" src="imagens/play.png" alt="play" width="150" height="170" title="Play"></a>
+<!---------------------------------------------------------------------------------------------------------------->
+<script src="infor.js"></script>
+</body>
+</html>
